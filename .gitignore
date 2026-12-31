@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.wrangler/
+*.tsbuildinfo
+.DS_Store
+
+# secrets
+.env
+.env.*
+.dev.vars*
+*.pem
+*.key

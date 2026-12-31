@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "macrosnap-app",
+  "pages_build_output_dir": "dist",
+  "compatibility_date": "2026-12-29",
+  "compatibility_flags": ["nodejs_compat"],
+  "vars": { "MAX_SCANS_PER_DAY": "200" },
+  "d1_databases": [{ "binding": "DB", "database_name": "macrosnap", "database_id": "17e3d8c2-dbb7-4a06-84cf-59d022c59c74", "migrations_dir": "migrations" }]
+}
